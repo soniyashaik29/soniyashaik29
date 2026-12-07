@@ -62,13 +62,5 @@
 ![](https://streak-stats.demolab.com/?user=soniyashaik29&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=soniyashaik29&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-  ## 💰 You can help me by Donating
-  ## 💰 Support & Donations
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/soniyashaik)
-
-<a href="https://buymeacoffee.com/soniyashaik" target="_blank">
-  <img src="qr-code.png" alt="Buy Me A Coffee QR Code" width="180" />
-</a>
 
   
